@@ -9,6 +9,7 @@ app-i18n/uim
 #in#
 
 #?in(os_linux_pkglist, CLD, CLDC, CLDL, CLDM, CLDX, CLDXS)!=#
+sys-apps/accountsservice
 x11-misc/lightdm
 #in#
 
